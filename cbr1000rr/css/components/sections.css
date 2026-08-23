@@ -1,0 +1,189 @@
+/* ============================================================
+   SECTIONS — Common & Individual Styles
+   ============================================================ */
+
+/* ===== SECTION COMMON ===== */
+.section-header {
+  margin-bottom: clamp(40px, 6vw, 80px);
+  position: relative;
+}
+
+.section-header.center { text-align: center; }
+
+.section-num {
+  display: block;
+  color: var(--rojo-honda);
+  margin-bottom: 0.5rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(52px, 7vw, 100px);
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+  color: var(--blanco-hielo);
+}
+
+.outline-text {
+  -webkit-text-stroke: 1px var(--blanco-hielo);
+  color: transparent;
+}
+
+/* ===== ANIMATION BASE ===== */
+.section-anim { opacity: 1; }
+
+.anim-target {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s var(--ease-smooth), transform 0.8s var(--ease-smooth);
+}
+
+.anim-target.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.anim-target:nth-child(2) { transition-delay: 0.1s; }
+.anim-target:nth-child(3) { transition-delay: 0.2s; }
+.anim-target:nth-child(4) { transition-delay: 0.3s; }
+.anim-target:nth-child(5) { transition-delay: 0.4s; }
+.anim-target:nth-child(6) { transition-delay: 0.5s; }
+
+/* ===== FILOSOFÍA ===== */
+.filosofia {
+  padding: var(--section-pad) 0;
+  background: var(--negro-carbon);
+}
+
+.filosofia-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(40px, 6vw, 100px);
+  align-items: center;
+}
+
+.filosofia-img-wrap {
+  position: relative;
+  clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%);
+  overflow: hidden;
+  border-radius: 0;
+}
+
+.filosofia-img-wrap img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.05);
+  transition: transform 0.8s var(--ease-smooth);
+}
+
+.filosofia-img-wrap:hover img { transform: scale(1.0); }
+
+.filosofia-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent 70%, var(--negro-carbon));
+}
+
+.filosofia-text h2 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4vw, 60px);
+  line-height: 1.05;
+  margin-bottom: 1.5rem;
+  color: var(--blanco-hielo);
+}
+
+.filosofia-text h2 em {
+  font-style: normal;
+  color: var(--rojo-honda);
+}
+
+.red-line {
+  width: 60px;
+  height: 2px;
+  background: var(--rojo-honda);
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 12px var(--rojo-honda);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s var(--ease-smooth) 0.3s;
+}
+
+.visible .red-line { transform: scaleX(1); }
+
+.filosofia-text p {
+  color: var(--plata-metalico);
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+.filosofia-stats-mini {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--gris-humo);
+}
+
+.fsm-item { display: flex; flex-direction: column; gap: 4px; }
+
+.fsm-num {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--rojo-honda);
+}
+
+.fsm-item .mono-text { color: var(--plata-metalico); font-size: 0.6rem; }
+
+/* ===== STATS ===== */
+.stats {
+  position: relative;
+  padding: var(--section-pad) 0;
+  background: var(--gris-titanio);
+  overflow: hidden;
+}
+
+.stats-inner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.stat-item {
+  text-align: center;
+  padding: clamp(20px, 3vw, 40px) clamp(10px, 2vw, 20px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(72px, 8vw, 110px);
+  line-height: 1;
+  color: var(--rojo-honda);
+  text-shadow: 0 0 40px rgba(204,0,0,0.5);
+}
+
+.stat-unit {
+  font-family: var(--font-sub);
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: 600;
+  color: var(--plata-metalico);
+  margin-top: -8px;
+}
+
+.stat-label { color: var(--plata-metalico); margin-top: 6px; font-size: 0.65rem; }
+
+.stat-sep {
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, var(--plata-metalico), transparent);
+  align-self: stretch;
+  opacity: 0.3;
+}

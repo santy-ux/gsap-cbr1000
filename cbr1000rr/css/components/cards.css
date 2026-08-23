@@ -1,0 +1,301 @@
+/* ============================================================
+   CARDS — Performance & Technology Cards
+   ============================================================ */
+
+/* ===== DISEÑO SECTION ===== */
+.diseno {
+  padding: var(--section-pad) 0;
+  background: var(--negro-profundo);
+}
+
+.diseno-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: center;
+}
+
+.diseno-img-wrap {
+  position: relative;
+}
+
+.diseno-img-wrap img {
+  width: 100%;
+  border-radius: 0;
+  filter: drop-shadow(0 0 40px rgba(204,0,0,0.25));
+  transition: filter 0.4s;
+}
+
+.diseno-img-wrap:hover img { filter: drop-shadow(0 0 60px rgba(204,0,0,0.45)); }
+
+/* Hotspots */
+.hotspot {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  z-index: 5;
+}
+
+.hotspot-dot {
+  width: 12px;
+  height: 12px;
+  background: var(--rojo-honda);
+  border-radius: 50%;
+  display: block;
+  box-shadow: 0 0 0 0 rgba(204,0,0,0.7);
+  animation: hotspotPulse 2s ease-out infinite;
+}
+
+@keyframes hotspotPulse {
+  0% { box-shadow: 0 0 0 0 rgba(204,0,0,0.8); }
+  70% { box-shadow: 0 0 0 14px rgba(204,0,0,0); }
+  100% { box-shadow: 0 0 0 0 rgba(204,0,0,0); }
+}
+
+.hotspot-tip {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  background: rgba(10,10,10,0.95);
+  border: 1px solid var(--rojo-honda);
+  border-radius: 0;
+  padding: 12px 16px;
+  min-width: 200px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  line-height: 1.6;
+  color: var(--blanco-hielo);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+  pointer-events: none;
+  z-index: 10;
+  white-space: normal;
+  box-shadow: 0 0 20px rgba(204,0,0,0.2);
+}
+
+.hotspot-tip strong {
+  display: block;
+  color: var(--rojo-honda);
+  margin-bottom: 4px;
+  font-size: 0.7rem;
+}
+
+.hotspot:hover .hotspot-tip,
+.hotspot:focus .hotspot-tip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* SVG Airflow */
+.airflow-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.air-line {
+  fill: none;
+  stroke: var(--rojo-honda);
+  stroke-width: 1;
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  animation: airflow 3s linear infinite;
+}
+
+.air-line:nth-child(2) { animation-delay: 0.75s; stroke: var(--plata-metalico); }
+.air-line:nth-child(3) { animation-delay: 1.5s; }
+.air-line:nth-child(4) { animation-delay: 2.25s; stroke: var(--plata-metalico); }
+
+@keyframes airflow {
+  to { stroke-dashoffset: -400; }
+}
+
+/* Diseño text */
+.diseno-text { display: flex; flex-direction: column; gap: 1.2rem; }
+.diseno-text p { color: var(--plata-metalico); font-size: 1.05rem; }
+
+.diseno-features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.diseno-features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-sub);
+  font-size: 0.95rem;
+  color: var(--plata-metalico);
+}
+
+.red-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--rojo-honda);
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 8px var(--rojo-honda);
+}
+
+/* ===== RENDIMIENTO ===== */
+.rendimiento {
+  padding: var(--section-pad) 0;
+  background: linear-gradient(180deg, var(--negro-carbon) 0%, var(--gris-titanio) 100%);
+}
+
+.perf-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin-bottom: clamp(40px, 5vw, 80px);
+  overflow: hidden;
+  border: 1px solid var(--gris-humo);
+  transition: border-color 0.3s;
+}
+
+.perf-card:hover { border-color: rgba(204,0,0,0.4); }
+
+.perf-card:last-child { margin-bottom: 0; }
+
+.perf-card-reverse { direction: rtl; }
+.perf-card-reverse > * { direction: ltr; }
+
+.perf-card-img {
+  overflow: hidden;
+}
+
+.perf-card-img img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-smooth);
+}
+
+.perf-card:hover .perf-card-img img { transform: scale(1.06); }
+
+.perf-card-content {
+  padding: clamp(32px, 4vw, 60px);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  background: var(--negro-carbon);
+}
+
+.perf-icon { margin-bottom: 0.5rem; }
+
+.perf-title {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5vw, 72px);
+  color: var(--rojo-honda);
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+.perf-desc { color: var(--plata-metalico); font-size: 0.95rem; flex-grow: 1; }
+
+.perf-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.perf-bar-label { flex-shrink: 0; min-width: 80px; font-size: 0.6rem; color: var(--plata-metalico); }
+
+.perf-bar {
+  flex-grow: 1;
+  height: 3px;
+  background: var(--gris-humo);
+  position: relative;
+  overflow: hidden;
+}
+
+.perf-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--rojo-honda), var(--rojo-fuego));
+  width: 0%;
+  transition: width 1.2s var(--ease-smooth);
+  box-shadow: 0 0 8px var(--rojo-honda);
+}
+
+.perf-bar-wrap .mono-text { font-size: 0.6rem; flex-shrink: 0; color: var(--rojo-honda); }
+
+/* ===== TECNOLOGÍA ===== */
+.tecnologia {
+  padding: var(--section-pad) 0;
+  background: var(--negro-profundo);
+  position: relative;
+}
+
+.tecnologia::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(204,0,0,0.04) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5px;
+  margin-top: clamp(40px, 5vw, 80px);
+}
+
+.tech-card {
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(204,0,0,0.2);
+  padding: clamp(28px, 3.5vw, 48px);
+  transition: border-color 0.3s, transform 0.3s, background 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.tech-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(204,0,0,0.04), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tech-card:hover { border-color: var(--rojo-honda); transform: scale(1.02); background: rgba(255,255,255,0.05); }
+.tech-card:hover::before { opacity: 1; }
+
+.tech-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  display: block;
+  filter: drop-shadow(0 0 8px rgba(204,0,0,0.5));
+}
+
+.tech-card h3 {
+  font-family: var(--font-sub);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--rojo-honda);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.tech-card p {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--plata-metalico);
+  line-height: 1.6;
+}

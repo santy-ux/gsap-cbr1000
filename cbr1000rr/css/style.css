@@ -1,0 +1,23 @@
+/* ============================================================
+   HONDA CBR 1000RR FIREBLADE — MAIN STYLES
+   Dark Racing Luxury — Cinematográfico, Veloz, Premium
+
+   Architecture:
+   - variables.css    → CSS custom properties
+   - base.css         → Reset & foundation
+   - components/      → Modular component styles
+   - responsive.css   → Media queries
+   ============================================================ */
+
+/* ===== IMPORTS ===== */
+@import url('./variables.css');
+@import url('./base.css');
+@import url('./components/navbar.css');
+@import url('./components/buttons.css');
+@import url('./components/hero.css');
+@import url('./components/sections.css');
+@import url('./components/cards.css');
+@import url('./components/gallery.css');
+@import url('./components/forms.css');
+@import url('./components/footer.css');
+@import url('./responsive.css');

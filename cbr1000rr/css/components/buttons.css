@@ -1,0 +1,50 @@
+/* ============================================================
+   BUTTONS COMPONENT
+   ============================================================ */
+
+.btn {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  padding: 14px 32px;
+  border-radius: 0;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s, transform 0.2s;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.15);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease-sharp);
+  z-index: -1;
+}
+
+.btn:hover::before { transform: scaleX(1); }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary {
+  background: var(--rojo-honda);
+  color: var(--blanco-hielo);
+  box-shadow: 0 0 30px rgba(204,0,0,0.3);
+}
+
+.btn-primary:hover { box-shadow: 0 0 50px rgba(204,0,0,0.5); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--blanco-hielo);
+  border: 1px solid var(--blanco-hielo);
+}
+
+.btn-outline:hover { border-color: var(--rojo-honda); color: var(--rojo-honda); }
+
+.btn-full { width: 100%; text-align: center; }

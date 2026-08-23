@@ -1,0 +1,160 @@
+/* ============================================================
+   FORMS — Contact & Inputs
+   ============================================================ */
+
+/* ===== COLORES ===== */
+.colores {
+  padding: var(--section-pad) 0;
+  background: var(--negro-carbon);
+}
+
+.color-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 80px);
+  align-items: center;
+  margin-top: clamp(40px, 5vw, 80px);
+}
+
+.color-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.color-img-wrap img {
+  width: 100%;
+  transition: opacity 0.5s ease;
+}
+
+.color-overlay {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: color;
+  transition: background 0.6s ease;
+  pointer-events: none;
+}
+
+.color-options {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.color-desc {
+  font-size: 0.75rem;
+  color: var(--plata-metalico);
+  line-height: 1.8;
+  transition: opacity 0.3s;
+}
+
+.color-swatches {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.swatch {
+  width: 48px;
+  height: 48px;
+  border: 3px solid transparent;
+  transition: border-color 0.2s, transform 0.2s;
+  outline: none;
+}
+
+.swatch:hover { transform: scale(1.1); }
+.swatch.active { border-color: var(--blanco-hielo); box-shadow: 0 0 16px rgba(255,255,255,0.3); }
+.swatch:focus-visible { outline: 2px solid var(--rojo-honda); outline-offset: 4px; }
+
+/* ===== CONTACTO ===== */
+.contacto {
+  position: relative;
+  padding: var(--section-pad) 0;
+  overflow: hidden;
+}
+
+.contacto-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.contacto-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contacto-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(5,5,5,0.88);
+}
+
+.contacto-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 8vw, 120px);
+  align-items: center;
+}
+
+.contacto-title {
+  font-family: var(--font-display);
+  font-size: clamp(60px, 8vw, 120px);
+  line-height: 0.9;
+  color: var(--blanco-hielo);
+  text-shadow: 0 0 40px rgba(204,0,0,0.4);
+}
+
+.contacto-sub {
+  font-family: var(--font-sub);
+  font-size: 1.1rem;
+  color: var(--plata-metalico);
+  margin-top: 1.5rem;
+}
+
+/* Form Styles */
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.65rem;
+  color: var(--plata-metalico);
+  letter-spacing: 0.15em;
+}
+
+.form-group input,
+.form-group textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding: 12px 0;
+  color: var(--blanco-hielo);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  width: 100%;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-bottom-color: var(--rojo-honda);
+  box-shadow: 0 4px 12px rgba(204,0,0,0.15);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(192,192,200,0.45);
+}

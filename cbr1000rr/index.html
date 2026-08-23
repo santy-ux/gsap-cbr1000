@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Honda CBR 1000RR Fireblade — 214 HP. La superbike más avanzada de Honda. Rendimiento absoluto, tecnología de MotoGP. Solicita tu prueba de manejo." />
+  <title>Honda CBR 1000RR Fireblade | La Bestia Roja</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght,0,400;0,600;0,700;1,400&family=Rajdhani:wght,400;500;600;700&family=IBM+Plex+Mono:ital,wght,0,300;0,400;1,300&display=swap" rel="stylesheet" />
+
+  <meta name="theme-color" content="#CC0000" />
+
+  <!-- Preload critical assets -->
+  <link rel="preload" href="assets/images/cbr_hero.png" as="image" fetchpriority="high" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== SKIP TO CONTENT ========== -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-logo">CBR <span>1000RR</span></div>
+    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+    <div class="loader-tagline">FIREBLADE — INICIANDO SISTEMA</div>
+  </div>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-trail" aria-hidden="true"></div>
+
+  <!-- ========== SCROLL SECTION INDICATOR ========== -->
+  <nav class="section-indicator" aria-label="Indicador de sección">
+    <div class="si-line"></div>
+    <span class="si-label" id="si-label">01</span>
+  </nav>
+
+  <!-- ========== NAVBAR ========== -->
+  <header id="navbar" role="banner">
+    <a href="#inicio" class="nav-logo" aria-label="CBR 1000RR inicio">CBR <span>1000RR</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-menu" role="navigation" aria-label="Menú principal">
+      <a href="#inicio" class="nav-link">INICIO</a>
+      <a href="#diseno" class="nav-link">DISEÑO</a>
+      <a href="#rendimiento" class="nav-link">RENDIMIENTO</a>
+      <a href="#tecnologia" class="nav-link">TECNOLOGÍA</a>
+      <a href="#galeria" class="nav-link">GALERÍA</a>
+      <a href="#especificaciones" class="nav-link">ESPECIFICACIONES</a>
+      <a href="#contacto" class="nav-link">CONTACTO</a>
+    </nav>
+    <a href="#contacto" class="btn btn-primary nav-cta" aria-label="Solicitar prueba de manejo">SOLICITAR PRUEBA</a>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== 01 HERO ========== -->
+    <div id="hero-sequence-container">
+      <section id="inicio" class="hero" aria-label="Sección principal">
+        <div class="hero-bg">
+          <canvas id="heroVideoCanvas" class="hero-bg-canvas" aria-hidden="true"></canvas>
+          <div class="hero-overlay"></div>
+        </div>
+        <canvas id="sparkCanvas" aria-hidden="true"></canvas>
+        <div class="hero-diagonal" aria-hidden="true"></div>
+        <div class="hero-watermark" aria-hidden="true">CBR 1000RR</div>
+
+        <div class="hero-content animate-in">
+        <p class="hero-pretitle mono-text">HONDA RACING CORPORATION — 2026</p>
+        <h1 class="hero-title">
+          <span class="word">NADA</span>
+          <span class="word">TE</span>
+          <span class="word">PREPARA</span>
+          <br/>
+          <span class="word accent-word">PARA</span>
+          <span class="word accent-word">ESTO.</span>
+        </h1>
+        <p class="hero-subtitle">Honda CBR 1000RR Fireblade — 214 HP. 14,500 RPM. Sin concesiones.</p>
+        <div class="hero-btns">
+          <a href="#diseno" class="btn btn-primary" id="btn-descubrir">DESCUBRIR LA BESTIA</a>
+          <a href="#especificaciones" class="btn btn-outline">VER ESPECIFICACIONES</a>
+        </div>
+      </div>
+
+      <a href="#filosofia" class="scroll-indicator" aria-label="Desplazar hacia abajo">
+        <span class="mono-text">DESLIZA</span>
+        <div class="scroll-arrow" aria-hidden="true">
+          <svg width="20" height="30" viewBox="0 0 20 30" fill="none"><path d="M10 0v24M2 16l8 8 8-8" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+      </a>
+    </section>
+    </div>
+
+    <!-- ========== 02 FILOSOFÍA ========== -->
+    <section id="filosofia" class="filosofia section-anim" aria-label="Filosofía de la marca">
+      <div class="filosofia-inner container">
+        <div class="filosofia-img-wrap">
+          <img src="assets/images/cbr_side_profile.png" alt="Honda CBR 1000RR vista lateral, perfil completo" loading="lazy" />
+          <div class="filosofia-img-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="filosofia-text">
+          <span class="label mono-text">HONDA RACING CORPORATION</span>
+          <h2>Nacida en el circuito.<br/><em>Domada para la calle.</em></h2>
+          <div class="red-line" aria-hidden="true"></div>
+          <p>Desde 1992, la Fireblade redefinió lo que una superbike podía ser. Impulsada por el ADN puro del MotoGP y la filosofía <strong>"Man, Machine, Road as One"</strong>, la CBR 1000RR no es una moto de calle con pretensiones de pista — es una máquina de carreras con matrícula.</p>
+          <p>Treinta años de evolución destilados en 201 kg de ingeniería japonesa de precisión. El mismo espíritu que llevó a Marc Márquez a seis títulos mundiales, ahora en tus manos.</p>
+          <div class="filosofia-stats-mini">
+            <div class="fsm-item">
+              <span class="fsm-num">1992</span>
+              <span class="mono-text">PRIMERA FIREBLADE</span>
+            </div>
+            <div class="fsm-item">
+              <span class="fsm-num">6×</span>
+              <span class="mono-text">CAMPEÓN MUNDIAL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 03 STATS ========== -->
+    <section id="stats" class="stats section-anim" aria-label="Estadísticas de rendimiento">
+      <div class="carbon-bg" aria-hidden="true"></div>
+      <div class="stats-inner container">
+        <div class="stat-item" data-target="214">
+          <span class="stat-num" aria-label="214 caballos de potencia">0</span>
+          <span class="stat-unit">HP</span>
+          <span class="stat-label mono-text">POTENCIA MÁXIMA</span>
+        </div>
+        <div class="stat-sep" aria-hidden="true"></div>
+        <div class="stat-item" data-target="201">
+          <span class="stat-num" aria-label="201 kilogramos peso total">0</span>
+          <span class="stat-unit">kg</span>
+          <span class="stat-label mono-text">PESO TOTAL</span>
+        </div>
+        <div class="stat-sep" aria-hidden="true"></div>
+        <div class="stat-item" data-target="299">
+          <span class="stat-num" aria-label="299 kilómetros por hora velocidad máxima">0</span>
+          <span class="stat-unit">km/h</span>
+          <span class="stat-label mono-text">VELOCIDAD MÁXIMA</span>
+        </div>
+        <div class="stat-sep" aria-hidden="true"></div>
+        <div class="stat-item" data-target="1000">
+          <span class="stat-num" aria-label="1000 cc desplazamiento">0</span>
+          <span class="stat-unit">cc</span>
+          <span class="stat-label mono-text">DESPLAZAMIENTO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 04 DISEÑO ========== -->
+    <section id="diseno" class="diseno section-anim" aria-label="Diseño aerodinámico">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num mono-text">04</span>
+          <h2 class="section-title">DISEÑADA<br/><span class="outline-text">POR EL VIENTO</span></h2>
+        </div>
+        <div class="diseno-layout">
+          <div class="diseno-img-wrap">
+            <img src="assets/images/cbr_front_aggressive.png" alt="Honda CBR 1000RR vista frontal agresiva con faros LED" loading="lazy" id="diseno-moto" />
+            <!-- Hotspots -->
+            <button class="hotspot" style="top:18%; left:48%;" aria-label="Carenado aerodinámico" data-tip="Carenado de fibra de carbono con canales de flujo activo. Downforce vertical optimizado en túnel de viento.">
+              <span class="hotspot-dot" aria-hidden="true"></span>
+              <div class="hotspot-tip" role="tooltip">
+                <strong>CARENADO CFD</strong><br/>Fibra de carbono. Downforce activo optimizado en túnel de viento de F1.
+              </div>
+            </button>
+            <button class="hotspot" style="top:28%; left:20%;" aria-label="Alerón aerodinámico winglet" data-tip="Alerones winglet de doble plano generan 30kg de downforce a 300 km/h.">
+              <span class="hotspot-dot" aria-hidden="true"></span>
+              <div class="hotspot-tip" role="tooltip">
+                <strong>WINGLETS DOBLE PLANO</strong><br/>30 kg de downforce a 300 km/h. Diseño inspirado en el RC213V.
+              </div>
+            </button>
+            <button class="hotspot" style="top:55%; left:30%;" aria-label="Frenos Brembo" data-tip="Frenos Brembo Stylema monobloc, doble disco flotante 330mm.">
+              <span class="hotspot-dot" aria-hidden="true"></span>
+              <div class="hotspot-tip" role="tooltip">
+                <strong>BREMBO STYLEMA</strong><br/>Pinzas monobloc. Discos flotantes 330mm. Frenada de precisión quirúrgica.
+              </div>
+            </button>
+            <button class="hotspot" style="top:42%; left:75%;" aria-label="Suspensión Öhlins" data-tip="Horquilla Öhlins NPX 43mm totalmente ajustable.">
+              <span class="hotspot-dot" aria-hidden="true"></span>
+              <div class="hotspot-tip" role="tooltip">
+                <strong>ÖHLINS NPX 43mm</strong><br/>Suspensión delantera totalmente ajustable. Tecnología directa de World Superbike.
+              </div>
+            </button>
+            <!-- SVG air flow lines -->
+            <svg class="airflow-svg" viewBox="0 0 600 400" aria-hidden="true">
+              <path class="air-line" d="M0,80 Q100,60 200,75 Q300,90 400,70 Q500,50 600,65"/>
+              <path class="air-line" d="M0,120 Q150,100 250,115 Q350,130 500,110 Q550,105 600,108"/>
+              <path class="air-line" d="M0,320 Q100,340 200,325 Q300,310 400,330 Q500,350 600,335"/>
+              <path class="air-line" d="M0,360 Q120,380 220,365 Q320,350 450,370 Q530,380 600,375"/>
+            </svg>
+          </div>
+          <div class="diseno-text">
+            <p class="label mono-text">AERODINÁMICA ACTIVA</p>
+            <p>Cada curva del carenado fue esculpida en colaboración con el programa MotoGP de Honda. El resultado es una geometría de alta resistencia que convierte el viento en presión, no en obstáculo.</p>
+            <ul class="diseno-features">
+              <li><span class="red-dot" aria-hidden="true"></span>Winglets de doble plano — 30 kg downforce</li>
+              <li><span class="red-dot" aria-hidden="true"></span>LED Matrix de 3 cámaras — visión nocturna total</li>
+              <li><span class="red-dot" aria-hidden="true"></span>Escape Akrapovič dual titanio</li>
+              <li><span class="red-dot" aria-hidden="true"></span>Neumáticos Pirelli Diablo Supercorsa SP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 05 RENDIMIENTO ========== -->
+    <section id="rendimiento" class="rendimiento section-anim" aria-label="Rendimiento técnico">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num mono-text">05</span>
+          <h2 class="section-title">RENDIMIENTO<br/><span class="outline-text">SIN LÍMITES</span></h2>
+        </div>
+        <!-- Card: Motor -->
+        <article class="perf-card">
+          <div class="perf-card-img">
+            <img src="assets/images/cbr_engine_detail.png" alt="Detalle del motor inline-4 de la Honda CBR 1000RR" loading="lazy" />
+          </div>
+          <div class="perf-card-content">
+            <div class="perf-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" width="48" height="48"><rect x="8" y="16" width="10" height="16" rx="1" stroke="#CC0000" stroke-width="2"/><rect x="20" y="12" width="10" height="20" rx="1" stroke="#CC0000" stroke-width="2"/><rect x="32" y="14" width="10" height="18" rx="1" stroke="#CC0000" stroke-width="2"/><path d="M6 32h38M6 16h38" stroke="#CC0000" stroke-width="1" stroke-dasharray="2 3"/></svg>
+            </div>
+            <h3 class="perf-title">MOTOR</h3>
+            <p class="perf-desc">Inline-4 cilindros, 999.9cc, DOHC 16 válvulas. Inyección electrónica PGM-FI de alta presión. Levas en cabeza de doble árbol con perfiles de competición. Potencia máxima entregada de forma lineal y explosiva desde los 6,000 RPM.</p>
+            <div class="perf-bar-wrap">
+              <span class="mono-text perf-bar-label">POTENCIA</span>
+              <div class="perf-bar" role="progressbar" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100" aria-label="Potencia 96%"><div class="perf-bar-fill" data-width="96"></div></div>
+              <span class="mono-text">96%</span>
+            </div>
+            <div class="perf-bar-wrap">
+              <span class="mono-text perf-bar-label">RESPUESTA</span>
+              <div class="perf-bar" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="Respuesta 94%"><div class="perf-bar-fill" data-width="94"></div></div>
+              <span class="mono-text">94%</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card: Frenos -->
+        <article class="perf-card perf-card-reverse">
+          <div class="perf-card-img">
+            <img src="assets/images/cbr_front_aggressive.png" alt="Sistema de frenos Brembo de la Honda CBR 1000RR" loading="lazy" />
+          </div>
+          <div class="perf-card-content">
+            <div class="perf-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" width="48" height="48"><circle cx="24" cy="24" r="16" stroke="#CC0000" stroke-width="2"/><circle cx="24" cy="24" r="8" stroke="#CC0000" stroke-width="2"/><path d="M24 8v4M24 36v4M8 24h4M36 24h4" stroke="#CC0000" stroke-width="2"/></svg>
+            </div>
+            <h3 class="perf-title">FRENOS</h3>
+            <p class="perf-desc">Brembo Stylema monobloc — el mismo sistema utilizado en el campeonato World Superbike. Doble disco flotante de 330mm en delantera, pinza de 4 pistones radial. ABS Dual CBS de precisión milimétrica con control de curva integrado.</p>
+            <div class="perf-bar-wrap">
+              <span class="mono-text perf-bar-label">PRECISIÓN</span>
+              <div class="perf-bar" role="progressbar" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100" aria-label="Precisión 99%"><div class="perf-bar-fill" data-width="99"></div></div>
+              <span class="mono-text">99%</span>
+            </div>
+            <div class="perf-bar-wrap">
+              <span class="mono-text perf-bar-label">CONTROL</span>
+              <div class="perf-bar" role="progressbar" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100" aria-label="Control 98%"><div class="perf-bar-fill" data-width="98"></div></div>
+              <span class="mono-text">98%</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card: Electrónica -->
+        <article class="perf-card">
+          <div class="perf-card-img">
+            <img src="assets/images/cbr_hero.png" alt="Sistema electrónico avanzado Honda CBR 1000RR en acción" loading="lazy" />
+          </div>
+          <div class="perf-card-content">
+            <div class="perf-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" width="48" height="48"><path d="M12 24l5-8h4l-4 6h6l-7 14 3-8h-7z" stroke="#CC0000" stroke-width="2" stroke-linejoin="round"/><rect x="28" y="10" width="12" height="4" rx="1" stroke="#CC0000" stroke-width="1.5"/><rect x="28" y="22" width="12" height="4" rx="1" stroke="#CC0000" stroke-width="1.5"/><rect x="28" y="34" width="12" height="4" rx="1" stroke="#CC0000" stroke-width="1.5"/><path d="M28 12h-4M28 24h-4M28 36h-4" stroke="#CC0000" stroke-width="1.5"/></svg>
+            </div>
+            <h3 class="perf-title">ELECTRÓNICA</h3>
+            <p class="perf-desc">Honda Selectable Torque Control (HSTC) con IMU de 6 ejes. 5 modos de conducción (Track, Sport, Street, Rain, User). Control de caballito, Launch Control y Quickshifter E-Clutch bidireccional integrados de serie.</p>
+            <div class="perf-bar-wrap">
+              <span class="mono-text perf-bar-label">INTELIGENCIA</span>
+              <div class="perf-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Inteligencia 100%"><div class="perf-bar-fill" data-width="100"></div></div>
+              <span class="mono-text">100%</span>
+            </div>
+            <div class="perf-bar-wrap">
+              <span class="mono-text perf-bar-label">SEGURIDAD</span>
+              <div class="perf-bar" role="progressbar" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100" aria-label="Seguridad 97%"><div class="perf-bar-fill" data-width="97"></div></div>
+              <span class="mono-text">97%</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== 06 TECNOLOGÍA ========== -->
+    <section id="tecnologia" class="tecnologia section-anim" aria-label="Tecnología avanzada">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-num mono-text">06</span>
+          <h2 class="section-title">INTELIGENCIA<br/><span class="outline-text">A 300 KM/H</span></h2>
+        </div>
+        <div class="tech-grid" role="list">
+          <article class="tech-card" role="listitem" tabindex="0">
+            <div class="tech-icon" aria-hidden="true">⚡</div>
+            <h3>Quickshifter E-Clutch</h3>
+            <p>Cambios sin embrague en subidas y bajadas de marchas. Tecnología directa del RC213V-S.</p>
+          </article>
+          <article class="tech-card" role="listitem" tabindex="0">
+            <div class="tech-icon" aria-hidden="true">🎯</div>
+            <h3>IMU 6 Ejes</h3>
+            <p>Control total de dinámica en tiempo real. Mide aceleración, yaw, pitch y roll para intervención milimétrica.</p>
+          </article>
+          <article class="tech-card" role="listitem" tabindex="0">
+            <div class="tech-icon" aria-hidden="true">🛑</div>
+            <h3>ABS Dual CBS</h3>
+            <p>Frenada de precisión quirúrgica con distribución inteligente de fuerza. Función de curva activa.</p>
+          </article>
+          <article class="tech-card" role="listitem" tabindex="0">
+            <div class="tech-icon" aria-hidden="true">🔄</div>
+            <h3>5 Modos de Conducción</h3>
+            <p>Track, Sport, Street, Rain y User configurable. Cada modo ajusta potencia, HSTC, frenos y suspensión.</p>
+          </article>
+          <article class="tech-card" role="listitem" tabindex="0">
+            <div class="tech-icon" aria-hidden="true">📊</div>
+            <h3>TFT Dashboard 5"</h3>
+            <p>Instrumentación conectada con smartphone. Navegación, telemetría en vivo y grabación de vuelta rápida.</p>
+          </article>
+          <article class="tech-card" role="listitem" tabindex="0">
+            <div class="tech-icon" aria-hidden="true">🔊</div>
+            <h3>Escape Dual Titanio</h3>
+            <p>Sistema de escape doble en titanio. Compatible con kit Akrapovič Stage 2 con aumento de 8 HP adicionales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 07 GALERÍA ========== -->
+    <section id="galeria" class="galeria section-anim" aria-label="Galería de imágenes">
+      <div class="gallery-slider" id="gallerySlider" role="region" aria-label="Galería de fotos CBR 1000RR" aria-live="polite">
+        <div class="gallery-track" id="galleryTrack">
+          <div class="gallery-slide" aria-label="Slide 1 de 4">
+            <img src="assets/images/cbr_hero.png" alt="CBR 1000RR en circuito nocturno bajo la lluvia" loading="lazy" />
+            <div class="slide-overlay"><span>EN EL PADDOCK</span></div>
+          </div>
+          <div class="gallery-slide" aria-label="Slide 2 de 4">
+            <img src="assets/images/cbr_side_profile.png" alt="CBR 1000RR vista lateral perfil de estudio" loading="lazy" />
+            <div class="slide-overlay"><span>PERFIL DE ESTUDIO</span></div>
+          </div>
+          <div class="gallery-slide" aria-label="Slide 3 de 4">
+            <img src="assets/images/cbr_engine_detail.png" alt="Detalle motor inline-4 CBR 1000RR" loading="lazy" />
+            <div class="slide-overlay"><span>CORAZÓN DE LA BESTIA</span></div>
+          </div>
+          <div class="gallery-slide" aria-label="Slide 4 de 4">
+            <img src="assets/images/cbr_front_aggressive.png" alt="CBR 1000RR vista frontal agresiva con faros encendidos" loading="lazy" />
+            <div class="slide-overlay"><span>CARA A CARA</span></div>
+          </div>
+        </div>
+
+        <button class="gallery-btn gallery-prev" id="galleryPrev" aria-label="Imagen anterior">
+          <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button class="gallery-btn gallery-next" id="galleryNext" aria-label="Imagen siguiente">
+          <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+
+        <div class="gallery-dots" id="galleryDots" role="tablist" aria-label="Indicadores de galería"></div>
+        <div class="gallery-counter" id="galleryCounter" aria-live="polite" aria-atomic="true">01 / 04</div>
+      </div>
+    </section>
+
+    <!-- ========== 08 COLORES ========== -->
+    <section id="colores" class="colores section-anim" aria-label="Variantes de color">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-num mono-text">08</span>
+          <h2 class="section-title">TU COLOR.<br/><span class="outline-text">TU IDENTIDAD.</span></h2>
+        </div>
+        <div class="color-selector">
+          <div class="color-img-wrap">
+            <img src="assets/images/cbr_side_profile.png" alt="Honda CBR 1000RR en color seleccionado" id="colorMoto" loading="lazy" />
+            <div class="color-overlay" id="colorOverlay" aria-hidden="true"></div>
+          </div>
+          <div class="color-options">
+            <p class="color-desc mono-text" id="colorDesc">Rojo Grand Prix — El rojo que ganó campeonatos. Idéntico al del RC213V de MotoGP.</p>
+            <div class="color-swatches" role="radiogroup" aria-label="Selector de color">
+              <button class="swatch active" data-color="red" data-overlay="rgba(180,0,0,0.0)" data-desc="Rojo Grand Prix — El rojo que ganó campeonatos. Idéntico al del RC213V de MotoGP." aria-label="Rojo Grand Prix" aria-pressed="true" style="background: #CC0000;"></button>
+              <button class="swatch" data-color="black" data-overlay="rgba(10,10,20,0.6)" data-desc="Negro Mate Pearl Morion — Oscuridad total. La opción más misteriosa de la gama." aria-label="Negro Mate" aria-pressed="false" style="background: #1a1a2e;"></button>
+              <button class="swatch" data-color="tricolor" data-overlay="rgba(0,40,120,0.25)" data-desc="Tricolor RC213V — Homenaje al protipo de Marc Márquez. Rojo, Blanco y Azul de HRC." aria-label="Tricolor HRC" aria-pressed="false" style="background: linear-gradient(135deg, #CC0000 33%, #fff 33% 66%, #0033A0 66%);"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 09 ESPECIFICACIONES ========== -->
+    <section id="especificaciones" class="especificaciones section-anim" aria-label="Especificaciones técnicas">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-num mono-text">09</span>
+          <h2 class="section-title">ESPECIFICACIONES<br/><span class="outline-text">TÉCNICAS</span></h2>
+        </div>
+        <div class="specs-table-wrap">
+          <table class="specs-table" aria-label="Tabla de especificaciones técnicas Honda CBR 1000RR">
+            <thead>
+              <tr><th scope="col">COMPONENTE</th><th scope="col">DETALLE TÉCNICO</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Motor</td><td>4 cilindros en línea, DOHC, 16 válvulas, 999.9cc</td></tr>
+              <tr><td>Potencia</td><td>214 CV @ 14,500 RPM</td></tr>
+              <tr><td>Torque</td><td>113 Nm @ 12,500 RPM</td></tr>
+              <tr><td>Transmisión</td><td>6 velocidades, E-Clutch bidireccional</td></tr>
+              <tr><td>Frenos Del.</td><td>Brembo Stylema monobloc, doble disco flotante 330mm</td></tr>
+              <tr><td>Frenos Tras.</td><td>Simple disco 220mm, ABS Dual CBS</td></tr>
+              <tr><td>Suspensión Del.</td><td>Öhlins NPX 43mm, totalmente ajustable</td></tr>
+              <tr><td>Suspensión Tras.</td><td>Öhlins TTX36, monoamortiguador ajustable</td></tr>
+              <tr><td>Peso Total</td><td>201 kg (con fluidos) / 178 kg en seco</td></tr>
+              <tr><td>Depósito</td><td>16.1 litros</td></tr>
+              <tr><td>Llantas Del.</td><td>120/70 ZR17 Pirelli Diablo Supercorsa</td></tr>
+              <tr><td>Llantas Tras.</td><td>190/55 ZR17 Pirelli Diablo Supercorsa</td></tr>
+              <tr><td>Electrónica</td><td>IMU 6 ejes, HSTC, Wheelie Control, Launch Control</td></tr>
+              <tr><td>Dashboard</td><td>TFT 5" color con conectividad Bluetooth</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="specs-cta">
+          <a href="#" class="btn btn-outline" aria-label="Descargar ficha técnica del CBR 1000RR en PDF">DESCARGAR FICHA TÉCNICA PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 10 TESTIMONIOS ========== -->
+    <section id="testimonios" class="testimonios section-anim" aria-label="Testimonios de pilotos">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-num mono-text">10</span>
+          <h2 class="section-title">QUIENES<br/><span class="outline-text">LA VIVEN.</span></h2>
+        </div>
+        <div class="testimonios-grid" role="list">
+          <article class="testimonio-card" role="listitem">
+            <div class="test-avatar" aria-hidden="true">CR</div>
+            <div class="test-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="test-quote">"La CBR 1000RR no se conduce. Se experimenta. Es como si la moto leyera tu mente antes de que tus manos actúen."</blockquote>
+            <p class="test-name">Carlos R.</p>
+            <p class="test-role mono-text">Piloto Amateur — Circuito de Jerez</p>
+          </article>
+          <article class="testimonio-card featured" role="listitem">
+            <div class="test-avatar" aria-hidden="true">AM</div>
+            <div class="test-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="test-quote">"Treinta años de Fireblade y esta generación es la más perfecta. El E-Clutch cambia completamente el concepto de lo que una superbike puede hacer."</blockquote>
+            <p class="test-name">Alejandro M.</p>
+            <p class="test-role mono-text">Instructor de Track Days — España</p>
+          </article>
+          <article class="testimonio-card" role="listitem">
+            <div class="test-avatar" aria-hidden="true">LP</div>
+            <div class="test-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="test-quote">"Venir de una Kawasaki H2 y subirte a la CBR es entender por qué Honda gana campeonatos. Es precisión pura."</blockquote>
+            <p class="test-name">Laura P.</p>
+            <p class="test-role mono-text">Entusiasta de Superbikes — México</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 11 CTA / CONTACTO ========== -->
+    <section id="contacto" class="contacto section-anim" aria-label="Formulario de contacto">
+      <div class="contacto-bg">
+        <img src="assets/images/cbr_hero.png" alt="" aria-hidden="true" loading="lazy" />
+        <div class="contacto-overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container contacto-inner">
+        <div class="contacto-header">
+          <h2 class="contacto-title">¿LISTO PARA<br/><span class="accent-word">SENTIRLA?</span></h2>
+          <p class="contacto-sub">Agenda tu prueba de manejo. Cupos limitados.</p>
+        </div>
+        <form class="contacto-form" id="contactoForm" novalidate aria-label="Formulario de solicitud de prueba de manejo">
+          <div class="form-group">
+            <label for="nombre" class="mono-text">NOMBRE COMPLETO</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name" aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="correo" class="mono-text">CORREO ELECTRÓNICO</label>
+            <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required autocomplete="email" aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="ciudad" class="mono-text">CIUDAD</label>
+            <input type="text" id="ciudad" name="ciudad" placeholder="Tu ciudad" required autocomplete="address-level2" aria-required="true" />
+          </div>
+          <div class="form-group">
+            <label for="mensaje" class="mono-text">MENSAJE / FECHA PREFERIDA</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos cuándo y cómo quieres vivir la experiencia..." rows="4" aria-required="false"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">ENVIAR SOLICITUD</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer role="contentinfo">
+    <div class="footer-top-line" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="nav-logo footer-logo" aria-label="CBR 1000RR — volver al inicio">CBR <span>1000RR</span></a>
+        <p class="mono-text footer-tagline">FIREBLADE — MAN, MACHINE, ROAD AS ONE</p>
+      </div>
+      <nav class="footer-links" aria-label="Navegación del pie de página">
+        <div class="footer-col">
+          <a href="#inicio">INICIO</a>
+          <a href="#diseno">DISEÑO</a>
+          <a href="#rendimiento">RENDIMIENTO</a>
+          <a href="#tecnologia">TECNOLOGÍA</a>
+        </div>
+        <div class="footer-col">
+          <a href="#galeria">GALERÍA</a>
+          <a href="#especificaciones">ESPECIFICACIONES</a>
+          <a href="#testimonios">TESTIMONIOS</a>
+          <a href="#contacto">CONTACTO</a>
+        </div>
+      </nav>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Instagram de Honda CBR">
+          <svg viewBox="0 0 24 24" fill="none" width="22" height="22" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube de Honda CBR">
+          <svg viewBox="0 0 24 24" fill="none" width="22" height="22" aria-hidden="true"><path d="M22 12s0-4.5-0.6-6.6a3.4 3.4 0 00-2.4-2.4C17 2.4 12 2.4 12 2.4s-5 0-7 0.6A3.4 3.4 0 002.6 5.4C2 7.5 2 12 2 12s0 4.5 0.6 6.6a3.4 3.4 0 002.4 2.4C7 21.6 12 21.6 12 21.6s5 0 7-0.6a3.4 3.4 0 002.4-2.4C22 16.5 22 12 22 12z" stroke="currentColor" stroke-width="1.5"/><polygon points="10,15.5 15.5,12 10,8.5" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook de Honda CBR">
+          <svg viewBox="0 0 24 24" fill="none" width="22" height="22" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p class="mono-text">© 2026 Honda Motor Co. Ltd. Todos los derechos reservados. | CBR 1000RR Fireblade®</p>
+    </div>
+  </footer>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button id="backToTop" aria-label="Volver al inicio" title="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
